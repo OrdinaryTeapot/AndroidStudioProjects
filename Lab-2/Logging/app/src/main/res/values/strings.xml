@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Logging</string>
+    <string name="enter_text">Введите текст</string>
+    <string name="button_text">Логирование Log</string>
+    <string name="button_timber_text">Логирование Timber</string>
+</resources>

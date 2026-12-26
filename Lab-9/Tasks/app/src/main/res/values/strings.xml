@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasks</string>
+    <string name="back">Назад</string>
+    <string name="pick_date">Выбрать дату</string>
+    <string name="sort">Сортировка</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="edit_task">Редактировать задачу</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="save">Сохранить</string>
+    <string name="title">Название</string>
+    <string name="description">Описание</string>
+    <string name="date">Дата</string>
+    <string name="time">Время</string>
+    <string name="no_tasks">На эту дату задач нет</string>
+    <string name="delete_confirm_title">Удалить задачу?</string>
+    <string name="delete_confirm_text">Это действие нельзя отменить.</string>
+    <string name="no_description">Без описания</string>
+    <string name="sort_time_asc">Время: по возрастанию</string>
+    <string name="sort_time_desc">Время: по убыванию</string>
+    <string name="sort_title_asc">Название: А → Я</string>
+    <string name="sort_title_desc">Название: Я → А</string>
+</resources>

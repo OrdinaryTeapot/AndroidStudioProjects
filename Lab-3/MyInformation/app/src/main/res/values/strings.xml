@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Information</string>
+    <string name="fio">Иванов Иван</string>
+    <string name="title">Студент-программист</string>
+    <string name="phone">+79998887766</string>
+    <string name="socials">\@ivanov_ivan</string>
+    <string name="email">iii@gmail.com</string>
+</resources>

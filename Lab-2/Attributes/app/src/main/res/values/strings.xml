@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Attributes</string>
+    <string name="enter_name">Введите текст</string>
+    <string name="button_black_text">Черный текст</string>
+    <string name="button_red_text">Красный текст</string>
+    <string name="button_size_8">Размер - 8 SP</string>
+    <string name="button_size_24">Размер - 24 SP</string>
+    <string name="button_white_background">Белый фон</string>
+    <string name="button_yellow_background">Желтый фон</string>
+</resources>

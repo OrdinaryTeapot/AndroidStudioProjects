@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Мой город — Кемерово</string>
+    <string name="back_button">Назад</string>
+
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_cinemas">Кинотеатры</string>
+    <string name="category_malls">Торговые центры</string>
+
+
+    <string name="coffee_1_name">Булочная-кондитерская № 1</string>
+    <string name="coffee_1_addr">Притомский просп., 7/2</string>
+    <string name="coffee_1_desc">Уютная городская кофейня со свежей выпечкой, авторскими рафами и видом на пешеходную улицу.</string>
+
+    <string name="coffee_2_name">Тортишная</string>
+    <string name="coffee_2_addr">Советский просп., 59А</string>
+    <string name="coffee_2_desc">Кафе-кондитерская, которая предлагает широкий выбор десертов, таких как корпусные десерты, чизкейки, тарталетки, а также огромный выбор кофе и других напитков.</string>
+
+    <string name="coffee_3_name">Wiener Wald</string>
+    <string name="coffee_3_addr">Молодёжный просп., 14</string>
+    <string name="coffee_3_desc">Кафе-кондитерская, которая предлагает широкий выбор тортов, пирожных и других кондитерских изделий, а также кофе.</string>
+
+
+    <string name="rest_1_name">Хачапури Марико</string>
+    <string name="rest_1_addr">Красноармейская ул., 144А</string>
+    <string name="rest_1_desc">Ресторан предлагает своим гостям аутентичную грузинскую кухню, приготовленную с любовью и уважением к традициям.</string>
+
+    <string name="rest_2_name">Шашлыкоff</string>
+    <string name="rest_2_addr">Советский просп., 28А</string>
+    <string name="rest_2_desc">Это место, где вы можете насладиться вкусной едой и приятной атмосферой.</string>
+
+    <string name="rest_3_name">3/4Trequarti</string>
+    <string name="rest_3_addr">Советский просп., 63</string>
+    <string name="rest_3_desc">Это идеальное место для тех, кто любит морепродукты и коктейли. Здесь вы можете попробовать свежие устрицы, мидии, гребешки и другие морские деликатесы.</string>
+
+
+    <string name="park_2_name">Парк Чудес</string>
+    <string name="park_2_addr">ул. Кирова, 4</string>
+    <string name="park_2_desc">Главный парк отдыха в историческом центре с аттракционами, колесом обозрения и выходом на набережную.</string>
+
+    <string name="park_1_name">Парк Ангелов</string>
+    <string name="park_1_addr">пр-т Ленина, 35</string>
+    <string name="park_1_desc">Современное ландшафтное пространство с поющими фонтанами, соснами, качелями и тихими аллеями.</string>
+
+    <string name="park_3_name">ПКИО Лесная сказка</string>
+    <string name="park_3_addr">Весенний просп., 5</string>
+    <string name="park_3_desc">Это идеальное место для семейного отдыха и тихих вечерних прогулок. Здесь есть красивый ухоженный пруд с рыбками и уточками, а также много разнообразных растений.</string>
+
+
+    <string name="cinema_2_name">Юбилейный</string>
+    <string name="cinema_2_addr">пр-т Ленина, 91</string>
+    <string name="cinema_2_desc">Современный многозальный кинотеатр с комфортными креслами и качественным звуком.</string>
+
+    <string name="cinema_3_name">Космос</string>
+    <string name="cinema_3_addr">ул. Рукавишникова, 20</string>
+    <string name="cinema_3_desc">Киноцентр с просторными залами и регулярными показами фестивального и мирового кино.</string>
+
+    <string name="cinema_1_name">Киноцентр Гринвич</string>
+    <string name="cinema_1_addr">Молодёжный просп., 2</string>
+    <string name="cinema_1_desc">Большой кинотеатр в торговом центре с широким репертуаром новинок проката.</string>
+
+
+    <string name="mall_1_name">Дабл Парк</string>
+    <string name="mall_1_addr">Молодёжный просп., 14</string>
+    <string name="mall_1_desc">Крупный торгово-развлекательный центр с магазинами одежды, фуд-кортом и развлечениями для всей семьи.</string>
+
+    <string name="mall_3_name">Я</string>
+    <string name="mall_3_addr">Кузнецкий просп., 33Б</string>
+    <string name="mall_3_desc">Популярный торговый комплекс в центре города с галереей магазинов, кафе и детскими зонами.</string>
+
+    <string name="mall_2_name">ТРЦ Гринвич</string>
+    <string name="mall_2_addr">Молодёжный пр-т, 2</string>
+    <string name="mall_2_desc">Современный торговый центр на ФПК с супермаркетом, бутиками и зоной отдыха.</string>
+</resources>

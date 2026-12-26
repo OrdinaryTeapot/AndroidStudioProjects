@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ArtSpaceApp</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+
+    <string name="artwork_1_title">Impression, Sunrise</string>
+    <string name="artwork_1_artist">Claude Monet</string>
+    <string name="artwork_1_year">1872</string>
+
+    <string name="artwork_2_title">The Starry Night</string>
+    <string name="artwork_2_artist">Vincent van Gogh</string>
+    <string name="artwork_2_year">1889</string>
+
+    <string name="artwork_3_title">The Persistence of Memory</string>
+    <string name="artwork_3_artist">Salvador Dalí</string>
+    <string name="artwork_3_year">1931</string>
+</resources>
